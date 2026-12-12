@@ -1,0 +1,15 @@
+metric	value
+mismatches_ont_hybrid	536
+mismatches_pacbio_hybrid	537
+mismatches_short_only	289
+shared_by_both_hybrids	535
+only_ont_hybrid	1
+only_pacbio_hybrid	2
+short_only_also_in_both_hybrids	271
+in_both_hybrids_not_in_short_only	264
+of_these_inside_short_only_aligned_regions	1
+shared_on_chromosome	516
+shared_on_plasmid	19
+chromosome_10kb_windows_with_shared_mismatch	56
+share_in_8_densest_10kb_windows	0.41
+8_densest_windows_start_kb:count	1110:34;1970:32;1260:29;1960:29;3480:26;1520:21;3580:21;1040:20
