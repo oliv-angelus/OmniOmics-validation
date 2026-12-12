@@ -30,11 +30,13 @@ PRISM run `rapid-tundra-417`, 12 December 2026, OmniOmics v1.1.10 installed
 from the .deb release on a clean machine (Ryzen 7 5700U, 8 cores, 7.1 GB RAM).
 The run itself used the code of the first v1.1.10 build (`e453c24`; version
 DOI [10.5281/zenodo.25112886](https://doi.org/10.5281/zenodo.25112886)). The
-same version was then republished with two display fixes that do not change
-how a pipeline runs (`f457bdc`): the run report keeps a downloaded database's
-release after it is validated, and the 16S 27F/1492R preset note was
-rewritten. The screens of the Inputs tab and of the run report were taken
-after that update.
+same version was then republished three times with changes that do not affect
+this run (current tag `c3c50ef`): the run report keeps a downloaded database's
+release after it is validated and the 16S 27F/1492R preset note was rewritten
+(`f457bdc`; the screens of the Inputs tab and of the run report were taken after
+this update), the package maintainer address (`495e987`), and DOGMA's functional
+beta diversity dispersion test with English MIMAG tier labels in MAGMA's MAG
+catalog (`f34fa88`, `c3c50ef`).
 
 ## This package
 
@@ -59,7 +61,7 @@ after that update.
 | v1.1.7 | `3aae99b` | [10.5281/zenodo.25110587](https://doi.org/10.5281/zenodo.25110587) |
 | v1.1.8 | `daa331d` | [10.5281/zenodo.25110950](https://doi.org/10.5281/zenodo.25110950) |
 | v1.1.9 | `c49c22f` | [10.5281/zenodo.25112625](https://doi.org/10.5281/zenodo.25112625) |
-| v1.1.10 | `e453c24` (republished as `f457bdc`) | [10.5281/zenodo.25112886](https://doi.org/10.5281/zenodo.25112886) |
+| v1.1.10 | `e453c24` (republished; current tag `c3c50ef`) | [10.5281/zenodo.25112886](https://doi.org/10.5281/zenodo.25112886) |
 
 The concept DOI [10.5281/zenodo.23958931](https://doi.org/10.5281/zenodo.23958931)
 resolves to the latest version.
