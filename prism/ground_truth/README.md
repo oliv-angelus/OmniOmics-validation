@@ -36,3 +36,15 @@ The vendor's classification uses GTDB-style names: *Gardnerella
 vaginalis* appears as *Bifidobacterium vaginale*, *Borrelia burgdorferi*
 as *Borreliella*/*Borrelia bissettiae*, *B. subtilis* as *Bacillus_P
 spizizenii*. Comparisons are made per target organism, not per name.
+
+## Theoretical 16S composition
+
+`zymo_16s_theoretical_composition.tsv`: the "16S Only" column of Table 1 of
+the ZymoBIOMICS Microbial Community Standard manual (cat. D6300, Ver. 1.1.5;
+the DNA standard of this community has the same theoretical composition),
+calculated by the manufacturer from the genomic DNA composition, genome size
+and 16S copy number. The 8 values sum to 100% for the 8 bacteria alone; the 4
+species ONT added are not part of it. `../results/deviation_vs_theoretical.py`
+compares each bacterium's share with it both as a share of all classified
+reads and after rescaling the 8 base bacteria to 100% (output in
+`../results/deviation_vs_theoretical.tsv`).

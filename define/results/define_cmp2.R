@@ -1,5 +1,7 @@
 suppressMessages(library(DESeq2))
 args <- commandArgs(TRUE); tab <- args[1]; src <- args[2]; map <- args[3]
+# optional 4th argument: folder for the full DESeq2 tables of each analysis
+out <- if (length(args) >= 4) args[4] else NA
 d <- read.delim(tab, check.names=FALSE, quote="")
 mp <- read.delim(map); d <- merge(d, mp, by="locus_tag")
 cc <- c("CTRL_D1_R1","CTRL_D1_R2","CTRL_D1_R3","PU239_D1_R1","PU239_D1_R2","PU239_D1_R3")
@@ -23,5 +25,14 @@ report <- function(lab, r1, r2) {
     sum(sign(r1[both,"log2FoldChange"])==sign(r2[both,"log2FoldChange"])), length(both),
     cor(r1[ok,"log2FoldChange"], r2[ok,"log2FoldChange"]), cor(r1[ok,"log2FoldChange"], r2[ok,"log2FoldChange"], method="spearman")))
 }
-report("A: as published (deposited n=3 with duplicated control column; DEFINE n=3 true replicates)", run(m1, 1:6), run(m2, 1:6))
-report("B: same design both sides (controls R1+R2, Pu-239 R1-R3)", run(m1, c(1,2,4,5,6)), run(m2, c(1,2,4,5,6)))
+save <- function(r, name) {
+  if (is.na(out)) return(invisible())
+  dir.create(out, showWarnings = FALSE, recursive = TRUE)
+  write.table(data.frame(gene = rownames(r), r, check.names = FALSE), file.path(out, paste0(name, ".tsv")),
+              sep = "\t", quote = FALSE, row.names = FALSE)
+}
+rA1 <- run(m1, 1:6); rA2 <- run(m2, 1:6); rB1 <- run(m1, c(1,2,4,5,6)); rB2 <- run(m2, c(1,2,4,5,6))
+save(rA1, "deseq2_DEFINE_scenarioA"); save(rA2, "deseq2_deposited_scenarioA")
+save(rB1, "deseq2_DEFINE_scenarioB"); save(rB2, "deseq2_deposited_scenarioB")
+report("A: as published (deposited n=3 with duplicated control column; DEFINE n=3 true replicates)", rA1, rA2)
+report("B: same design both sides (controls R1+R2, Pu-239 R1-R3)", rB1, rB2)

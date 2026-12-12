@@ -1,0 +1,33 @@
+classification	target	comparison	theoretical_pct	observed_pct	deviation_pct	within_2fold
+PRISM	P.aeruginosa	raw	4.2	2.68	-36	yes
+PRISM	P.aeruginosa	renormalized	4.2	3.33	-21	yes
+PRISM	E.coli	raw	10.1	4.34	-57	no
+PRISM	E.coli	renormalized	10.1	5.40	-47	yes
+PRISM	S.enterica	raw	10.4	5.89	-43	yes
+PRISM	S.enterica	renormalized	10.4	7.33	-30	yes
+PRISM	L.fermentum	raw	18.4	13.81	-25	yes
+PRISM	L.fermentum	renormalized	18.4	17.17	-7	yes
+PRISM	E.faecalis	raw	9.9	9.25	-7	yes
+PRISM	E.faecalis	renormalized	9.9	11.51	+16	yes
+PRISM	S.aureus	raw	15.5	14.41	-7	yes
+PRISM	S.aureus	renormalized	15.5	17.91	+16	yes
+PRISM	L.monocytogenes	raw	14.1	13.93	-1	yes
+PRISM	L.monocytogenes	renormalized	14.1	17.33	+23	yes
+PRISM	B.subtilis	raw	17.4	16.10	-7	yes
+PRISM	B.subtilis	renormalized	17.4	20.02	+15	yes
+ONT vendor	P.aeruginosa	raw	4.2	2.51	-40	yes
+ONT vendor	P.aeruginosa	renormalized	4.2	3.13	-26	yes
+ONT vendor	E.coli	raw	10.1	4.06	-60	no
+ONT vendor	E.coli	renormalized	10.1	5.05	-50	yes
+ONT vendor	S.enterica	raw	10.4	4.92	-53	no
+ONT vendor	S.enterica	renormalized	10.4	6.12	-41	yes
+ONT vendor	L.fermentum	raw	18.4	13.52	-27	yes
+ONT vendor	L.fermentum	renormalized	18.4	16.84	-8	yes
+ONT vendor	E.faecalis	raw	9.9	9.70	-2	yes
+ONT vendor	E.faecalis	renormalized	9.9	12.09	+22	yes
+ONT vendor	S.aureus	raw	15.5	14.71	-5	yes
+ONT vendor	S.aureus	renormalized	15.5	18.32	+18	yes
+ONT vendor	L.monocytogenes	raw	14.1	15.15	+7	yes
+ONT vendor	L.monocytogenes	renormalized	14.1	18.87	+34	yes
+ONT vendor	B.subtilis	raw	17.4	15.71	-10	yes
+ONT vendor	B.subtilis	renormalized	17.4	19.57	+12	yes

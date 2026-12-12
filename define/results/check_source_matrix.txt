@@ -1,0 +1,13 @@
+matrix: 4566 genes x 90 columns
+
+counts columns (30): Ec_Con_D1_R1 Ec_Con_D1_R2 Ec_Con_D1_R3 Ec_Con_D15_R1 Ec_Con_D15_R2 Ec_Con_D15_R3 Ec_Pu239_D1_R1 Ec_Pu239_D1_R2 Ec_Pu239_D1_R3 Ec_Pu239_D15_R1 Ec_Pu239_D15_R2 Ec_Pu239_D15_R3 Ec_H3_D1_R1 Ec_H3_D1_R2 Ec_H3_D1_R3 Ec_H3_D15_R1 Ec_H3_D15_R2 Ec_H3_D15_R3 Ec_Fe55_D1_R1 Ec_Fe55_D1_R2 Ec_Fe55_D1_R3 Ec_Fe55_D15_R1 Ec_Fe55_D15_R2 Ec_Fe55_D15_R3 Ec_FeCl3Con_D1_R1 Ec_FeCl3Con_D1_R2 Ec_FeCl3Con_D1_R3 Ec_FeCl3Con_D15_R1 Ec_FeCl3Con_D15_R2 Ec_FeCl3Con_D15_R3
+  identical(): counts.Ec_Con_D1_R2 == counts.Ec_Con_D1_R3 -> TRUE
+  identical(): counts.Ec_FeCl3Con_D1_R1 == counts.Ec_FeCl3Con_D1_R2 -> TRUE
+
+abundance columns (30): Ec_Con_D1_R1 Ec_Con_D1_R2 Ec_Con_D1_R3 Ec_Con_D15_R1 Ec_Con_D15_R2 Ec_Con_D15_R3 Ec_Pu239_D1_R1 Ec_Pu239_D1_R2 Ec_Pu239_D1_R3 Ec_Pu239_D15_R1 Ec_Pu239_D15_R2 Ec_Pu239_D15_R3 Ec_H3_D1_R1 Ec_H3_D1_R2 Ec_H3_D1_R3 Ec_H3_D15_R1 Ec_H3_D15_R2 Ec_H3_D15_R3 Ec_Fe55_D1_R1 Ec_Fe55_D1_R2 Ec_Fe55_D1_R3 Ec_Fe55_D15_R1 Ec_Fe55_D15_R2 Ec_Fe55_D15_R3 Ec_FeCl3Con_D1_R1 Ec_FeCl3Con_D1_R2 Ec_FeCl3Con_D1_R3 Ec_FeCl3Con_D15_R1 Ec_FeCl3Con_D15_R2 Ec_FeCl3Con_D15_R3
+  identical(): abundance.Ec_Con_D1_R2 == abundance.Ec_Con_D1_R3 -> TRUE
+  identical(): abundance.Ec_FeCl3Con_D1_R1 == abundance.Ec_FeCl3Con_D1_R2 -> TRUE
+
+identical(counts.Ec_Con_D1_R2, counts.Ec_Con_D1_R3) = TRUE
+identical(counts.Ec_Con_D1_R1, counts.Ec_Con_D1_R2) = FALSE
+DEFINE identical(CTRL_D1_R2, CTRL_D1_R3) = FALSE ; Pearson r = 0.9802 ; column totals: 946232 11942868 7262998 

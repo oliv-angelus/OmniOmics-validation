@@ -1,0 +1,73 @@
+target	set	expected	counting	size_factors	feature	log2FC	lfcSE	padj	met
+amtB	14 targets	up	KO	default	K03320	3.749	0.494	3.33e-13	TRUE
+glnA	14 targets	up	KO	default	K01915	2.708	0.22	5.15e-33	TRUE
+gltB	14 targets	up	KO	default	K00265	3.014	0.228	5.34e-38	TRUE
+gltD	14 targets	up	KO	default	K00266	4.217	0.471	5.69e-18	TRUE
+gltS	14 targets	up	KO	default	K00284	2.589	0.248	6e-24	TRUE
+glnD	14 targets	up	KO	default	K00990	5.566	0.586	4.85e-20	TRUE
+glnB	14 targets	up	KO	default	K04751	3.934	0.408	1.34e-20	TRUE
+glnK	14 targets	up	KO	default	K04752	4.14	0.413	3.25e-22	TRUE
+NtrC-family	14 targets	up	KO	default	K07712	2.629	0.346	3.26e-13	TRUE
+assimilatory nitrate reduction	14 targets	up	KO	default	assimilatory nitrate reduction	0.323	0.286	0.319	FALSE
+nitrification (all)	14 targets	down	KO	default	nitrification (all)	-5.147	0.582	1.51e-17	TRUE
+denitrification (most)	14 targets	down	KO	default	denitrification (most)	-2.945	0.473	2.8e-09	TRUE
+crp	14 targets	down	KO	default	K10914	0.756	0.288	0.0158	FALSE
+rpoN	14 targets	down	KO	default	K03092	-1.214	0.26	1.05e-05	TRUE
+nirB	other t8 response	up	KO	default	K00362	8.471	0.392	2.98e-100	TRUE
+nirD	other t8 response	up	KO	default	K00363	4.26	0.961	2.89e-05	TRUE
+GDH EC 1.4.1.4	other t8 response	up	KO	default	K00262	-0.361	0.392	0.42	FALSE
+GDH EC 1.4.1.3	other t8 response	down	KO	default	K00261	-2.935	0.393	7.9e-13	TRUE
+amtB	14 targets	up	KO	total_reads	K03320	5.001	0.384	2.87e-36	TRUE
+glnA	14 targets	up	KO	total_reads	K01915	3.58	0.511	3.24e-11	TRUE
+gltB	14 targets	up	KO	total_reads	K00265	3.835	0.581	4.35e-10	TRUE
+gltD	14 targets	up	KO	total_reads	K00266	4.8	0.762	2.74e-09	TRUE
+gltS	14 targets	up	KO	total_reads	K00284	3.413	0.591	5.52e-08	TRUE
+glnD	14 targets	up	KO	total_reads	K00990	6.38	0.75	4.87e-16	TRUE
+glnB	14 targets	up	KO	total_reads	K04751	5.022	0.365	2.97e-40	TRUE
+glnK	14 targets	up	KO	total_reads	K04752	5.197	0.337	4.12e-50	TRUE
+NtrC-family	14 targets	up	KO	total_reads	K07712	3.373	0.671	2.54e-06	TRUE
+assimilatory nitrate reduction	14 targets	up	KO	total_reads	assimilatory nitrate reduction	1.34	0.423	0.00364	TRUE
+nitrification (all)	14 targets	down	KO	total_reads	nitrification (all)	-3.946	0.445	2.68e-17	TRUE
+denitrification (most)	14 targets	down	KO	total_reads	denitrification (most)	-1.802	0.379	9.17e-06	TRUE
+crp	14 targets	down	KO	total_reads	K10914	1.559	0.564	0.0115	FALSE
+rpoN	14 targets	down	KO	total_reads	K03092	-0.398	0.618	0.594	FALSE
+nirB	other t8 response	up	KO	total_reads	K00362	9.198	0.661	4.82e-41	TRUE
+nirD	other t8 response	up	KO	total_reads	K00363	5.797	0.802	7.09e-12	TRUE
+GDH EC 1.4.1.4	other t8 response	up	KO	total_reads	K00262	0.422	0.694	0.617	FALSE
+GDH EC 1.4.1.3	other t8 response	down	KO	total_reads	K00261	-1.928	0.495	0.000311	TRUE
+amtB	14 targets	up	gene_name	default	amtB	7.159	0.529	1.23e-39	TRUE
+glnA	14 targets	up	gene_name	default	glnA	2.52	0.225	2.02e-27	TRUE
+gltB	14 targets	up	gene_name	default	gltB	2.862	0.243	3.85e-30	TRUE
+gltD	14 targets	up	gene_name	default	gltD	4.371	0.398	1.8e-26	TRUE
+gltS	14 targets	up	gene_name	default	gltS	NA	NA	NA	FALSE
+glnD	14 targets	up	gene_name	default	glnD	5.383	0.606	1.36e-17	TRUE
+glnB	14 targets	up	gene_name	default	glnB	4.369	0.325	3.78e-39	TRUE
+glnK	14 targets	up	gene_name	default	glnK	4.691	0.305	6.06e-51	TRUE
+NtrC-family	14 targets	up	gene_name	default	NtrC-family	4.888	0.637	1.98e-13	TRUE
+assimilatory nitrate reduction	14 targets	up	gene_name	default	assimilatory nitrate reduction	0.165	0.261	0.585	FALSE
+nitrification (all)	14 targets	down	gene_name	default	nitrification (all)	-5.282	0.562	1.39e-19	TRUE
+denitrification (most)	14 targets	down	gene_name	default	denitrification (most)	-3.094	0.454	7.64e-11	TRUE
+crp	14 targets	down	gene_name	default	crp	-0.29	0.369	0.493	FALSE
+rpoN	14 targets	down	gene_name	default	rpoN	-1.377	0.32	5.43e-05	TRUE
+nirB	other t8 response	up	gene_name	default	nirB	9.575	0.572	3.52e-60	TRUE
+nirD	other t8 response	up	gene_name	default	nirD	10.214	1.036	1.86e-21	TRUE
+GDH EC 1.4.1.4	other t8 response	up	gene_name	default	NA	NA	NA	NA	NA
+GDH EC 1.4.1.3	other t8 response	down	gene_name	default	NA	NA	NA	NA	NA
+amtB	14 targets	up	gene_name	total_reads	amtB	7.923	0.808	6.41e-21	TRUE
+glnA	14 targets	up	gene_name	total_reads	glnA	3.585	0.489	3.21e-12	TRUE
+gltB	14 targets	up	gene_name	total_reads	gltB	3.876	0.569	9.94e-11	TRUE
+gltD	14 targets	up	gene_name	total_reads	gltD	5.243	0.693	6.16e-13	TRUE
+gltS	14 targets	up	gene_name	total_reads	gltS	NA	NA	NA	FALSE
+glnD	14 targets	up	gene_name	total_reads	glnD	6.381	0.759	9.79e-16	TRUE
+glnB	14 targets	up	gene_name	total_reads	glnB	5.48	0.412	1.22e-37	TRUE
+glnK	14 targets	up	gene_name	total_reads	glnK	5.715	0.384	6.38e-47	TRUE
+NtrC-family	14 targets	up	gene_name	total_reads	NtrC-family	5.723	0.888	1e-09	TRUE
+assimilatory nitrate reduction	14 targets	up	gene_name	total_reads	assimilatory nitrate reduction	1.34	0.405	0.00215	TRUE
+nitrification (all)	14 targets	down	gene_name	total_reads	nitrification (all)	-3.946	0.43	1.81e-18	TRUE
+denitrification (most)	14 targets	down	gene_name	total_reads	denitrification (most)	-1.802	0.355	1.85e-06	TRUE
+crp	14 targets	down	gene_name	total_reads	crp	0.845	0.405	0.057	FALSE
+rpoN	14 targets	down	gene_name	total_reads	rpoN	-0.363	0.633	0.624	FALSE
+nirB	other t8 response	up	gene_name	total_reads	nirB	10.42	0.74	3.64e-42	TRUE
+nirD	other t8 response	up	gene_name	total_reads	nirD	11.401	1.156	4.04e-21	TRUE
+GDH EC 1.4.1.4	other t8 response	up	gene_name	total_reads	NA	NA	NA	NA	NA
+GDH EC 1.4.1.3	other t8 response	down	gene_name	total_reads	NA	NA	NA	NA	NA

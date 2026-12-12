@@ -53,3 +53,16 @@ CAT/BAT, EUKulele and the paired MAGMA MAG database (`--omit-from cat_setup euku
 - `raw_tool_outputs/deseq2_results_allko.csv` — the script's results for all KOs + 3 NCycDB categories
 - `raw_tool_outputs/target_counts_allko.csv` — counts of the 14 targets per sample
 - `raw_tool_outputs/deseq2_results.csv`, `gene_family_count_matrix.csv` — counting by gene name
+
+## Sensitivity analysis: counting and size factors (added December 2026)
+
+`de_2x2.R` → `sensitivity_2x2.tsv` separates the two choices that differ between the KO analysis and `de_n4.R`: counting by KEGG ortholog or by eggNOG gene name, and DESeq2's default size factors or size factors from each sample's total Salmon reads. Everything else is the same in the four cells (full matrix, ≥ 60 reads in total, pooled NCycDB categories as rows, default dispersion fit, BH over every feature tested, FDR < 0.01). It reproduces the packaged KO results exactly (maximum log2FC difference 0).
+
+| | default size factors | total-read size factors |
+|---|---|---|
+| KO counting | 12 of 14 | 12 of 14 |
+| gene-name counting | 11 of 14 | 11 of 14 |
+
+Counting changes one target: gltS is not detected under gene names (most K00284 transcripts are named gltB). Size factors change two, in opposite ways: with total-read size factors assimilatory nitrate reduction becomes significant and rpoN stops being significant. The log2 fold change of assimilatory nitrate reduction is positive in all four cells (0.17 to 1.34); only its significance changes. crp is not met in any cell.
+
+The 14 targets were taken from the source's text on N uptake, assimilation, regulation, nitrification and denitrification; no selection rule was written down when they were chosen. Other t8 responses the source reports as significant were scored separately (not among the 14): nirB and nirD up (met in all four cells), glutamate dehydrogenase EC 1.4.1.4 (K00262) up (not met: not significant) and EC 1.4.1.3 (K00261) down (met), the last two under KO counting only, since eggNOG names both gdhA.
