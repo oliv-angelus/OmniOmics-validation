@@ -43,6 +43,7 @@ catalog (`f34fa88`, `c3c50ef`).
 | Version | DOI |
 |---|---|
 | concept (latest) | [10.5281/zenodo.22780175](https://doi.org/10.5281/zenodo.22780175) |
+| v2.0.3 | [10.5281/zenodo.25156792](https://doi.org/10.5281/zenodo.25156792) |
 | v2.0.2 | [10.5281/zenodo.25117257](https://doi.org/10.5281/zenodo.25117257) |
 | v2.0.1 | [10.5281/zenodo.24365548](https://doi.org/10.5281/zenodo.24365548) |
 | v2.0.0 | [10.5281/zenodo.24364687](https://doi.org/10.5281/zenodo.24364687) |
